@@ -4,8 +4,8 @@ const path = require("path");
 const ROOT_DIR = __dirname;
 const PARTIALS_DIR = path.join(ROOT_DIR, "partials");
 
-const headerContent = fs.readFileSync(path.join(PARTIALS_DIR, "header.html"), "utf8").trim();
-const footerContent = fs.readFileSync(path.join(PARTIALS_DIR, "footer.html"), "utf8").trim();
+const headerContent = fs.readFileSync(path.join(PARTIALS_DIR, "header.part"), "utf8").trim();
+const footerContent = fs.readFileSync(path.join(PARTIALS_DIR, "footer.part"), "utf8").trim();
 
 const TARGET_DIRS = ["guide", "articles"];
 
